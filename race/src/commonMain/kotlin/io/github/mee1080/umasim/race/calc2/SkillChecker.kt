@@ -309,6 +309,8 @@ private fun checkCondition(
 
         "is_tight_track" -> condition.preChecked(baseSetting.trackDetail.tightTrack)
 
+        "is_run_at_full_speed" -> condition.checkInRaceBool { simulation.fullSpurt }
+
         "run_at_full_speed_random" -> condition.checkInRaceBool {
             val position = simulation.fullSpurtRandomPosition[skill.id] ?: return@checkInRaceBool false
             simulation.startPosition >= position

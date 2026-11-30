@@ -1147,7 +1147,7 @@ Peerless Heroine
 ->phase==1&corner!=0&order_rate<=50&ground_type==1
 「中盤、コーナー、順位率50以下（チャンミ～5/LoH～6）、芝」、現在速度4500(特殊36)、持続3.0
 ->is_activate_other_skill_detail==1&run_at_full_speed_random==1&order<=3&distance_type==3
-「上記効果発動後、全開スパート、順位<=3、中距離」、伸びを見せる4000、持続2.0
+「上記効果発動後、全開スパート中ランダム、順位<=3、中距離」、伸びを見せる4000、持続2.0
 
 咲う花形
 [万折不撓の纏]ラッキーライラック 固有
@@ -1210,7 +1210,7 @@ running_style==3@running_style==4->distance_rate>=50
 distance_type==2@distance_type==3->phase==2&lastspurt==2&order_rate>=40
 「マイル」または「中距離」の後「終盤前半、最大スパート、順位率40以上（チャンミ4～/LoH5～）」、現在速度3500、持続5.0
 ->is_activate_other_skill_detail==1&run_at_full_speed_random==1&is_used_skill_id_with_detail_one==204452
-「上記効果発動後、全開スパート、スキル1つ目の条件で発動==204452」、伸びを見せる3000、持続2.0
+「上記効果発動後、全開スパート中ランダム、スキル1つ目の条件で発動==204452」、伸びを見せる3000、持続2.0
 
 想像×創造＝∞
 [Miracle Author]キセキ 固有
@@ -2196,7 +2196,7 @@ Vive la GOLD
 ->running_style==1&ground_type==1&phase_firsthalf_random==1&order_rate<=40
 「逃げ、芝、中盤前半ランダム、順位率40以下（チャンミ～4/LoH～5）」、目標速度3500、持続6.0
 ->is_activate_other_skill_detail==1&run_at_full_speed_random==1&order<=3&distance_type==4
-「上記効果発動後、全開スパート、順位<=3、長距離」、伸びを見せる3000、持続2.0
+「上記効果発動後、全開スパート中ランダム、順位<=3、長距離」、伸びを見せる3000、持続2.0
 
 Have S'more Love!
 [Baa Baa Patisserie]タイキシャトル 固有
@@ -6859,7 +6859,7 @@ phase==2&distance_diff_rate>=50->running_style==4&phase_firsthalf_random==3&is_l
 レース終盤のどこかで加速力がすごく上がる、または全開スパート発動時にしばらくの間前に出る＜短距離/マイル＞
 評価点633、進化元SP320、人気:パワー60
 distance_type==1@distance_type==2->is_run_at_full_speed==1
-「短距離」または「マイル」の後「is_run_at_full_speed==1」、現在速度3500、持続4.0
+「短距離」または「マイル」の後「全開スパート」、現在速度3500、持続4.0
 distance_type==1@distance_type==2->phase_random==2
 「短距離」または「マイル」の後「終盤前半ランダム」、加速5000、持続3.0
 
@@ -9808,7 +9808,7 @@ track_id==10009&course_distance==2200&popularity>=4@track_id==10201&popularity>=
 distance_type==3@distance_type==4->phase==1&blocked_side_continuetime>=2
 「中距離」または「長距離」の後「中盤、横ブロック継続>=2」、目標速度3500、体力350、持続2.4
 ->is_activate_other_skill_detail==1&ground_type==1&order_rate<=70&run_at_full_speed_random==1&track_id>=10001&track_id<=10010
-「上記効果発動後、芝、順位率70以下（チャンミ～6/LoH～8）、全開スパート、レース場>=10001、レース場<=10010」、伸びを見せる4000、持続1.2
+「上記効果発動後、芝、順位率70以下（チャンミ～6/LoH～8）、全開スパート中ランダム、レース場>=10001、レース場<=10010」、伸びを見せる4000、持続1.2
 
 負けたくない！
 [Fleur Enneigée]サクラチヨノオー 進化(気炎万丈)
@@ -10550,7 +10550,7 @@ Rush to Catch Me!
 レース終盤以降に追い抜こうとすると加速力がすごく上がる、または全開スパート発動時にしばらくの間前に出る＜短距離/マイル＞
 評価点633、進化元SP360、人気:パワー60
 distance_type==1@distance_type==2->is_run_at_full_speed==1
-「短距離」または「マイル」の後「is_run_at_full_speed==1」、現在速度3500、持続4.0
+「短距離」または「マイル」の後「全開スパート」、現在速度3500、持続4.0
 distance_type==1@distance_type==2->phase>=2&is_overtake==1
 「短距離」または「マイル」の後「終盤、追い抜きモード」、加速5000、持続2.0
 
@@ -11124,7 +11124,7 @@ Out in Front
 ->distance_type==3&running_style==2&distance_rate>=50
 「中距離、先行、距離割合>=50」、現在速度4500、持続3.0
 ->is_activate_other_skill_detail==1&run_at_full_speed_random==1&track_id==10005&base_stamina>=1000
-「上記効果発動後、全開スパート、中山レース場、基礎スタミナ>=1000」、伸びを見せる2000、持続3.0
+「上記効果発動後、全開スパート中ランダム、中山レース場、基礎スタミナ>=1000」、伸びを見せる2000、持続3.0
 
 快速
 レース後半のどこかでわずかに前に出て持久力をほんのわずかに回復する
@@ -13747,7 +13747,7 @@ distance_rate>=66&order_rate_out40_continue==1->running_style==3&distance_type==
 ->running_style==3&distance_type==3&is_lastspurt==1
 「差し、中距離、ラストスパート」、加速2000、現在速度1500、持続1.2
 ->is_activate_other_skill_detail==1&run_at_full_speed_random==1&order_rate>=20&order_rate<=50
-「上記効果発動後、全開スパート、順位率20～50（チャンミ2～5/LoH3～6）」、伸びを見せる4000、持続1.2
+「上記効果発動後、全開スパート中ランダム、順位率20～50（チャンミ2～5/LoH3～6）」、伸びを見せる4000、持続1.2
 
 頂を目指して
 レース終盤始めの早めのどこかで中団以降だと加速力がわずかに上がる＜差し・中距離＞
@@ -13768,7 +13768,7 @@ distance_rate>=66&order_rate_out40_continue==1->running_style==3&distance_type==
 ->running_style==3&distance_type==3&phase_random==1
 「差し、中距離、中盤ランダム」、目標速度2500、持続4.0
 ->is_activate_other_skill_detail==1&run_at_full_speed_random==1&order_rate>=20&order_rate<=50
-「上記効果発動後、全開スパート、順位率20～50（チャンミ2～5/LoH3～6）」、伸びを見せる4000、持続1.2
+「上記効果発動後、全開スパート中ランダム、順位率20～50（チャンミ2～5/LoH3～6）」、伸びを見せる4000、持続1.2
 
 優等生
 レース中盤のどこかで中団以降だとしばらくの間速度がちょっと上がる＜中距離＞
@@ -14468,7 +14468,7 @@ The Next Phase
 全開スパート中どこかでわずかに伸びを見せる＜中距離＞
 評価点217、SP180、人気:パワー20
 ->run_at_full_speed_random==1&distance_type==3
-「全開スパート、中距離」、伸びを見せる2000、持続2.0
+「全開スパート中ランダム、中距離」、伸びを見せる2000、持続2.0
 
 百花繚乱
 レース中盤の直線のどこかで前方だとしばらくの間速度が少し上がる＜先行・中距離＞
@@ -14504,7 +14504,7 @@ The Next Phase
 全開スパート中どこかで少し前に出てちょっと伸びを見せる
 評価点263、SP200、人気:パワー20
 ->run_at_full_speed_random==1
-「全開スパート」、現在速度2500、伸びを見せる1000、持続2.0
+「全開スパート中ランダム」、現在速度2500、伸びを見せる1000、持続2.0
 
 圧倒
 レース終盤始めのどこかで前方だと加速力が上がる＜短距離＞
@@ -14995,7 +14995,7 @@ running_style==3@running_style==4->phase==1&change_order_onetime<0
 全開スパート中どこかでわずかに伸びを見せる＜長距離＞
 評価点217、SP180、人気:パワー20
 ->run_at_full_speed_random==1&distance_type==4
-「全開スパート、長距離」、伸びを見せる2000、持続2.0
+「全開スパート中ランダム、長距離」、伸びを見せる2000、持続2.0
 
 螺旋のエキスパート
 いずれかのコーナーのどこかで速度が上がる
@@ -15042,7 +15042,7 @@ running_style==3@running_style==4->phase==1&change_order_onetime<0
 ->running_style==3&phase_laterhalf_random==1
 「差し、中盤後半ランダム」、目標速度3500、持続4.0
 distance_type==2@distance_type==3->is_activate_other_skill_detail==1&run_at_full_speed_random==1&order_rate>=20&order_rate<=70
-「マイル」または「中距離」の後「上記効果発動後、全開スパート、順位率20～70（チャンミ2～6/LoH3～8）」、伸びを見せる4000、持続1.2
+「マイル」または「中距離」の後「上記効果発動後、全開スパート中ランダム、順位率20～70（チャンミ2～6/LoH3～8）」、伸びを見せる4000、持続1.2
 
 静寂を裂いて
 レース終盤が迫ったどこかで中団以降だとしばらくの間速度がちょっと上がる＜作戦・差し＞
