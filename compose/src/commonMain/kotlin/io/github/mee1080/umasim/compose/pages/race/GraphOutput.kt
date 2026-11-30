@@ -12,11 +12,11 @@ import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.unit.dp
 import io.github.koalaplot.core.ChartLayout
 import io.github.koalaplot.core.Symbol
-import io.github.koalaplot.core.legend.FlowLegend2
+import io.github.koalaplot.core.legend.FlowLegend
 import io.github.koalaplot.core.legend.LegendLocation
 import io.github.koalaplot.core.line.AreaBaseline
-import io.github.koalaplot.core.line.AreaPlot2
-import io.github.koalaplot.core.line.LinePlot2
+import io.github.koalaplot.core.line.AreaPlot
+import io.github.koalaplot.core.line.LinePlot
 import io.github.koalaplot.core.style.AreaStyle
 import io.github.koalaplot.core.style.LineStyle
 import io.github.koalaplot.core.util.ExperimentalKoalaPlotApi
@@ -62,7 +62,7 @@ private fun GraphArea(state: AppState, graphData: GraphData, dispatch: Operation
             modifier = Modifier.height(height.dp),
             legend = {
                 val legends = if (graphData.paceMakerData.isEmpty()) defaultLegends else virtualLegends
-                FlowLegend2(
+                FlowLegend(
                     itemCount = legends.size,
                     symbol = { Symbol(shape = RectangleShape, fillBrush = SolidColor(legends[it].second)) },
                     label = { Text(legends[it].first) },
@@ -78,22 +78,22 @@ private fun GraphArea(state: AppState, graphData: GraphData, dispatch: Operation
                 rememberAxisContent(),
                 rememberAxisContent(),
             ) {
-                AreaPlot2(
+                AreaPlot(
                     data = graphData.straightData.map { Point(it.first, it.second) },
                     areaBaseline = AreaBaseline.HorizontalLine(0f),
                     areaStyle = AreaStyle(SolidColor(Color(0, 128, 255)), 0.15f),
                 )
-                AreaPlot2(
+                AreaPlot(
                     data = graphData.cornerData.map { Point(it.first, it.second) },
                     areaBaseline = AreaBaseline.HorizontalLine(0f),
                     areaStyle = AreaStyle(SolidColor(Color(128, 0, 255)), 0.15f),
                 )
-                AreaPlot2(
+                AreaPlot(
                     data = graphData.upSlopeData.map { Point(it.first, it.second + 0.1f) },
                     areaBaseline = AreaBaseline.HorizontalLine(0.1f),
                     areaStyle = AreaStyle(SolidColor(Color(0, 255, 128)), 0.15f),
                 )
-                AreaPlot2(
+                AreaPlot(
                     data = graphData.downSlopeData.map { Point(it.first, it.second + 0.1f) },
                     areaBaseline = AreaBaseline.HorizontalLine(0.1f),
                     areaStyle = AreaStyle(SolidColor(Color(255, 255, 0)), 0.15f),
@@ -107,25 +107,25 @@ private fun GraphArea(state: AppState, graphData: GraphData, dispatch: Operation
                 VerticalLineAnnotation(graphData.phase1Start, LineStyle(SolidColor(Color.Black), 1.dp, alpha = 0.8f))
                 VerticalLineAnnotation(graphData.phase2Start, LineStyle(SolidColor(Color.Black), 1.dp, alpha = 0.8f))
                 HorizontalLineAnnotation(graphData.staminaZero, LineStyle(SolidColor(Color.Black), 1.dp, alpha = 0.8f))
-                LinePlot2(
+                LinePlot(
                     data = graphData.laneData.map { Point(it.first, it.second) },
                     lineStyle = LineStyle(SolidColor(Color.Green), 2.dp),
                 )
                 if (graphData.paceMakerData.isNotEmpty()) {
-                    LinePlot2(
+                    LinePlot(
                         data = graphData.paceMakerData.map { Point(it.first, it.second) },
                         lineStyle = LineStyle(SolidColor(Color(0, 255, 255)), 2.dp),
                     )
                 }
-                LinePlot2(
+                LinePlot(
                     data = graphData.speedData.map { Point(it.first, it.second) },
                     lineStyle = LineStyle(SolidColor(Color.Blue), 2.dp),
                 )
-                LinePlot2(
+                LinePlot(
                     data = graphData.staminaData.map { Point(it.first, it.second) },
                     lineStyle = LineStyle(SolidColor(Color(255, 128, 100)), 2.dp),
                 )
-                LinePlot2(
+                LinePlot(
                     data = graphData.staminaOverData.map { Point(it.first, it.second) },
                     lineStyle = LineStyle(SolidColor(Color.Red), 2.dp),
                 )
@@ -155,7 +155,7 @@ private fun GraphArea(state: AppState, graphData: GraphData, dispatch: Operation
                             }
                         }
                         if (skill.end != null) {
-                            LinePlot2(
+                            LinePlot(
                                 data = listOf(Point(skill.start, top - 0.003f), Point(skill.end, top - 0.003f)),
                                 lineStyle = LineStyle(SolidColor(Color.Red), 2.dp),
                             )
