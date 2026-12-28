@@ -4,6 +4,8 @@ settings.conf
 /.kotlin
 /.claude
 
+/rl
+
 .gradle
 .idea
 build

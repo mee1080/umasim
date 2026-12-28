@@ -8,11 +8,11 @@ import io.github.mee1080.umasim.scenario.shuntaisai.ShuntaisaiScenarioEvents
 import io.github.mee1080.umasim.simulation2.Runner
 
 fun simulateShuntaisai() {
-    doShuntaisaiSimulationS2(StatusType.SPEED, "[silent_night.log]エアシャカール")
-    doShuntaisaiSimulationS2(StatusType.SPEED, "[あたたかな影を並べて]ビリーヴ")
-//    doShuntaisaiSimulationS2(StatusType.STAMINA)
+//    doShuntaisaiSimulationS2(StatusType.SPEED, "[silent_night.log]エアシャカール")
+//    doShuntaisaiSimulationS2(StatusType.SPEED, "[あたたかな影を並べて]ビリーヴ")
+    doShuntaisaiSimulationS2(StatusType.STAMINA, "[紅蓮を纏いて]カツラギエース")
 //    doShuntaisaiSimulationS2(StatusType.POWER)
-//    doShuntaisaiSimulationS2(StatusType.WISDOM)
+    doShuntaisaiSimulationS2(StatusType.WISDOM, "[春待月、恵風吹きて]メジロブライト")
 //    doShuntaisaiSimulationS2(StatusType.POWER, "[Time of Departure]マヤノトップガン")
 //    doShuntaisaiSimulationS2(StatusType.FRIEND, "[いとどめでたき、まつりかな]吾妻")
 }
